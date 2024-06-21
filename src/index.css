@@ -1,0 +1,17 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer components{
+.herogrid{
+    grid-template-areas: "hero";
+}
+.text{
+    grid-area: hero;
+
+}
+.image{
+    grid-area: hero;
+}
+}
+
