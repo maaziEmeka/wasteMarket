@@ -11,13 +11,13 @@ const Nav = () => {
               <a href="">Services</a>
             </li>
             <li className=" my-8 text-lg">
+              <a href="">Guide</a>
+            </li>
+            <li className=" my-8 text-lg">
               <a href="">FAQs</a>
             </li>
             <li className=" my-8 text-lg">
               <a href="">Contact</a>
-            </li>
-            <li className=" my-8 text-lg">
-              <a href="">Guide</a>
             </li>
           </ul>
         </nav>
