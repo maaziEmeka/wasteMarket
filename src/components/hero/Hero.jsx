@@ -6,8 +6,8 @@ const Hero = () => {
     <>
       <div className="  h-screen overflow-hidden bg-[#266024] px-6 md:px-10">
         <div className=" herogrid relative max-w-[1440px] mx-auto h-screen grid lg:grid-cols-[repeat(auto-fit,minmax(50%,auto))] place-items-center ">
-          <div className="text relative z-1 col-[1/span 1] pt-32 sm:pt-0  grid grid-cols-[repeat(2,minmax(auto,1fr))] gap-y-4 place-items-center lg:justify-items-start self-start sm:self-center text-center lg:text-left">
-            <div className="col-span-full   text-white leading-tight lg:leading-[60px]   font-semibold text-[8vw] lg:text-[56px] xl:text-[58px] xl:leading-[60px]">
+          <div className="text relative z-1 col-[1/span 1]   grid grid-cols-[repeat(2,minmax(auto,1fr))] gap-y-4 place-items-center lg:justify-items-start  sm:self-center text-center lg:text-left">
+            <div className="col-span-full font-['Open_Sans']   text-white leading-tight lg:leading-[60px] font-bold text-[8vw] lg:text-5xl xl:text-[58px] xl:leading-[60px]">
               Unlock the hidden
               <br />
               value{" "}
@@ -20,7 +20,7 @@ const Hero = () => {
               </span>{" "}
               in your Trash
             </div>
-            <p className="col-span-full text-2xl leading-7 text-slate-200 text-xl  ">
+            <p className="col-span-full font-['Open_Sans'] text-2xl leading-7 text-slate-200 text-xl  ">
               In just a few clicks you can transform your trash-can into a
               money-making-can, make lucrative trades with materials you intend
               disposing.
