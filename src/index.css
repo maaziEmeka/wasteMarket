@@ -15,17 +15,17 @@
     grid-area: hero;
 }
 
- @media screen and (min-width:360px) and (max-width:375px)  {
+ @media screen and (min-width:360px) and (max-width:540px)  {
    .image{
     display: none;
-
    }
-  
+ 
 }
 @media (min-width:540px)  {
     .image{
          display: none;
     }
+    
       }
 }
 
