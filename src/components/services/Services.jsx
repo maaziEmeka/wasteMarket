@@ -1,5 +1,11 @@
 import React from 'react'
 import metals from "../../assets/images/services/metals.png"
+import plastics from "../../assets/images/services/plastics.png";
+import furniture from "../../assets/images/services/furniture.png";
+import textile from "../../assets/images/services/textiles.png";
+import appliance from "../../assets/images/services/appliance.png";
+import hardware from "../../assets/images/services/hardware.png";
+
 
 const Services = () => {
   return (
@@ -13,7 +19,7 @@ const Services = () => {
             Below is a curated list of waste materials you can trade on
             WasteMarket
           </p>
-          <div className="container py-10 mx-auto  grid md:grid-cols-[repeat(auto-fill,minmax(22rem,1fr))] justify-center gap-5">
+          <div className="container py-10 mx-auto  grid md:grid-cols-[repeat(auto-fill,minmax(22rem,1fr))] justify-center gap-10">
             <div className="card flex flex-col py-8 px-5 gap-5 rounded-xl shadow-lg">
               <img src={metals} alt="scrap metals" className=" rounded-xl" />
               <h3 className=' text-2xl font-extrabold font-["Open_Sans"]'>
@@ -26,7 +32,105 @@ const Services = () => {
                   Learn More
                 </a>
               </p>
-              <a href="http://" className="p-3 text-center text-white text-lg font-semibold bg-[#00A36A] rounded-xl">
+              <a
+                href="http://"
+                className="p-3 text-center text-white text-lg font-semibold bg-[#00A36A] rounded-xl"
+              >
+                Trade Now
+              </a>
+            </div>
+            <div className="card flex flex-col py-8 px-5 gap-5 rounded-xl shadow-lg">
+              <img src={plastics} alt="scrap metals" className=" rounded-xl" />
+              <h3 className=' text-2xl font-extrabold font-["Open_Sans"]'>
+                PLASTICS
+              </h3>
+              <p className="description text-lg text-[#565353]">
+                Any form of plastic that you may call rubbish might just be a
+                cashback waiting to be earned ..{" "}
+                <a href="" className="text-[#00A36A] font-medium ">
+                  Learn More
+                </a>
+              </p>
+              <a
+                href="http://"
+                className="p-3 text-center text-white text-lg font-semibold bg-[#00A36A] rounded-xl"
+              >
+                Trade Now
+              </a>
+            </div>
+            <div className="card flex flex-col py-8 px-5 gap-5 rounded-xl shadow-lg">
+              <img src={furniture} alt="scrap metals" className=" rounded-xl" />
+              <h3 className=' text-2xl font-extrabold font-["Open_Sans"]'>
+                FURNITURE
+              </h3>
+              <p className="description text-lg text-[#565353]">
+                Resell any piece of furniture thats redundant or obsolete make
+                the best out of your property..{" "}
+                <a href="" className="text-[#00A36A] font-medium ">
+                  Learn More
+                </a>
+              </p>
+              <a
+                href="http://"
+                className="p-3 text-center text-white text-lg font-semibold bg-[#00A36A] rounded-xl"
+              >
+                Trade Now
+              </a>
+            </div>
+            <div className="card flex flex-col py-8 px-5 gap-5 rounded-xl shadow-lg">
+              <img src={textile} alt="scrap metals" className=" rounded-xl" />
+              <h3 className=' text-2xl font-extrabold font-["Open_Sans"]'>
+                TEXTILES
+              </h3>
+              <p className="description text-lg text-[#565353]">
+                You certainly have clothes that you have outgrown or has gone
+                out of fashion , cash-in on them and update your style..{" "}
+                <a href="" className="text-[#00A36A] font-medium ">
+                  Learn More
+                </a>
+              </p>
+              <a
+                href="http://"
+                className="p-3 text-center text-white text-lg font-semibold bg-[#00A36A] rounded-xl"
+              >
+                Trade Now
+              </a>
+            </div>
+            <div className="card flex flex-col py-8 px-5 gap-5 rounded-xl shadow-lg">
+              <img src={appliance} alt="scrap metals" className=" rounded-xl" />
+              <h3 className=' text-2xl font-extrabold font-["Open_Sans"]'>
+                APPLIANCES
+              </h3>
+              <p className="description text-lg text-[#565353]">
+                That hit to start appliance might just require a change, cash in
+                on it and get the latest tech out there..{" "}
+                <a href="" className="text-[#00A36A] font-medium ">
+                  Learn More
+                </a>
+              </p>
+              <a
+                href="http://"
+                className="p-3 text-center text-white text-lg font-semibold bg-[#00A36A] rounded-xl"
+              >
+                Trade Now
+              </a>
+            </div>
+            <div className="card flex flex-col py-8 px-5 gap-5 rounded-xl shadow-lg">
+              <img src={hardware} alt="scrap metals" className=" rounded-xl" />
+              <h3 className=' text-2xl font-extrabold font-["Open_Sans"]'>
+                HARDWARE
+              </h3>
+              <p className="description text-lg text-[#565353]">
+                For the tech gurus out there that obsolete hardware lying beside you might just
+                be the code to run to get  a new tech  ..{" "}
+                <a href="" className="text-[#00A36A] font-medium ">
+                  Learn More
+                </a>
+              </p>
+              <a
+                href="http://"
+                className="p-3 text-center text-white text-lg font-semibold bg-[#00A36A] rounded-xl"
+              >
                 Trade Now
               </a>
             </div>
