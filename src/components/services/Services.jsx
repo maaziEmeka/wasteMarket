@@ -25,7 +25,7 @@ const Services = () => {
               <h3 className=' text-2xl font-extrabold font-["Open_Sans"]'>
                 METALS
               </h3>
-              <p className="description text-lg text-[#565353]">
+              <p className="description text-lg text-[#565353] flex-1">
                 These include but not limited to aluminium, copper, lead,
                 nickel, tin, zinc, as well as all kinds of metals containers ..{" "}
                 <a href="" className="text-[#00A36A] font-medium ">
@@ -44,7 +44,7 @@ const Services = () => {
               <h3 className=' text-2xl font-extrabold font-["Open_Sans"]'>
                 PLASTICS
               </h3>
-              <p className="description text-lg text-[#565353]">
+              <p className="description text-lg text-[#565353] flex-1">
                 Any form of plastic that you may call rubbish might just be a
                 cashback waiting to be earned ..{" "}
                 <a href="" className="text-[#00A36A] font-medium ">
@@ -63,7 +63,7 @@ const Services = () => {
               <h3 className=' text-2xl font-extrabold font-["Open_Sans"]'>
                 FURNITURE
               </h3>
-              <p className="description text-lg text-[#565353]">
+              <p className="description text-lg text-[#565353] flex-1">
                 Resell any piece of furniture thats redundant or obsolete make
                 the best out of your property..{" "}
                 <a href="" className="text-[#00A36A] font-medium ">
@@ -82,7 +82,7 @@ const Services = () => {
               <h3 className=' text-2xl font-extrabold font-["Open_Sans"]'>
                 TEXTILES
               </h3>
-              <p className="description text-lg text-[#565353]">
+              <p className="description text-lg text-[#565353] flex-1">
                 You certainly have clothes that you have outgrown or has gone
                 out of fashion , cash-in on them and update your style..{" "}
                 <a href="" className="text-[#00A36A] font-medium ">
@@ -101,7 +101,7 @@ const Services = () => {
               <h3 className=' text-2xl font-extrabold font-["Open_Sans"]'>
                 APPLIANCES
               </h3>
-              <p className="description text-lg text-[#565353]">
+              <p className="description text-lg text-[#565353] flex-1">
                 That hit to start appliance might just require a change, cash in
                 on it and get the latest tech out there..{" "}
                 <a href="" className="text-[#00A36A] font-medium ">
@@ -120,7 +120,7 @@ const Services = () => {
               <h3 className=' text-2xl font-extrabold font-["Open_Sans"]'>
                 HARDWARE
               </h3>
-              <p className="description text-lg text-[#565353]">
+              <p className="description text-lg text-[#565353] flex-1">
                 For the tech gurus out there that obsolete hardware lying beside you might just
                 be the code to run to get  a new tech  ..{" "}
                 <a href="" className="text-[#00A36A] font-medium ">
@@ -131,7 +131,7 @@ const Services = () => {
                 href="http://"
                 className="p-3 text-center text-white text-lg font-semibold bg-[#00A36A] rounded-xl"
               >
-                Trade Now
+              Trade Now
               </a>
             </div>
           </div>
