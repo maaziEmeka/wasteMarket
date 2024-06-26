@@ -3,6 +3,7 @@ import Hero from "./components/hero/Hero"
 import  About from "./components/about/About"
 import Services from "./components/services/Services"
 import Guide from "./components/guide/Guide";
+import Faqs from "./components/faqs/Faqs";
  
 
 function App() {
@@ -13,6 +14,8 @@ function App() {
       <About/>
       <Services/>
       <Guide/>
+      <Faqs/>
+
     </>
   );
 }
