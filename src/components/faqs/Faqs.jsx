@@ -22,7 +22,7 @@ export default function Faqs() {
           <div className="container py-10 mx-auto  flex flex-col lg:flex-row justify-between gap-10">
             <div className=" grid gap-10 lg:basis-[50%]">
               <div className="card flex items-center flex-wrap  py-8 px-5 gap-5 rounded-xl bg-[#f1fff1]">
-                <h3 className=' text-base md:text-2xl basis-[70%]  font-extrabold font-["Open_Sans"] mr-auto'>
+                <h3 className=' text-base md:text-2xl basis-[80%]  font-extrabold font-["Open_Sans"] mr-auto'>
                   What is Waste Market ?
                 </h3>
                 <a
@@ -45,7 +45,7 @@ export default function Faqs() {
               </div>
 
               <div className="card flex items-center flex-wrap  py-8 px-5 gap-5 rounded-xl bg-[#f1fff1]">
-                <h3 className=' text-base md:text-2xl basis-[70%]  font-extrabold font-["Open_Sans"] mr-auto'>
+                <h3 className=' text-base md:text-2xl basis-[80%]  font-extrabold font-["Open_Sans"] mr-auto'>
                   What types of waste can I trade on this platform ?
                 </h3>
                 <a
@@ -69,7 +69,7 @@ export default function Faqs() {
               </div>
 
               <div className="card flex items-center flex-wrap  py-8 px-5 gap-5 rounded-xl bg-[#f1fff1]">
-                <h3 className=' text-base md:text-2xl basis-[70%]  font-extrabold font-["Open_Sans"] mr-auto'>
+                <h3 className=' text-base md:text-2xl basis-[80%]  font-extrabold font-["Open_Sans"] mr-auto'>
                   How do I create an account on this platform ?
                 </h3>
                 <a
@@ -93,7 +93,7 @@ export default function Faqs() {
               </div>
 
               <div className="card flex items-center flex-wrap  py-8 px-5 gap-5 rounded-xl bg-[#f1fff1]">
-                <h3 className=' text-base md:text-2xl basis-[70%]  font-extrabold font-["Open_Sans"] mr-auto'>
+                <h3 className=' text-base md:text-2xl basis-[80%]  font-extrabold font-["Open_Sans"] mr-auto'>
                   What is the process for buying and selling waste on this
                   platform?
                 </h3>
@@ -122,7 +122,7 @@ export default function Faqs() {
 
             <div className="grid gap-10   lg:basis-[50%]">
               <div className="card flex items-center flex-wrap  py-8 px-5 gap-5 rounded-xl bg-[#f1fff1]">
-                <h3 className=' text-base md:text-2xl basis-[70%]  font-extrabold font-["Open_Sans"] mr-auto'>
+                <h3 className=' text-base md:text-2xl basis-[80%]  font-extrabold font-["Open_Sans"] mr-auto'>
                   How do I ensure the quality of the waste I'm buying or
                   selling?
                 </h3>
@@ -147,7 +147,7 @@ export default function Faqs() {
               </div>
 
               <div className="card flex items-center flex-wrap  py-8 px-5 gap-5 rounded-xl bg-[#f1fff1]">
-                <h3 className=' text-base md:text-2xl basis-[70%]  font-extrabold font-["Open_Sans"] mr-auto'>
+                <h3 className=' text-base md:text-2xl basis-[80%]  font-extrabold font-["Open_Sans"] mr-auto'>
                   What are the payment terms for buying and selling waste on
                   this platform ?
                 </h3>
@@ -172,7 +172,7 @@ export default function Faqs() {
               </div>
 
               <div className="card flex items-center flex-wrap  py-8 px-5 gap-5 rounded-xl bg-[#f1fff1]">
-                <h3 className=' text-base md:text-2xl basis-[70%]  font-extrabold font-["Open_Sans"] mr-auto'>
+                <h3 className=' text-base md:text-2xl basis-[80%]  font-extrabold font-["Open_Sans"] mr-auto'>
                   How do I contact customer support if I have an issue with my
                   transaction ?
                 </h3>
@@ -196,7 +196,7 @@ export default function Faqs() {
               </div>
 
               <div className="card flex items-center flex-wrap  py-8 px-5 gap-5 rounded-xl bg-[#f1fff1]">
-                <h3 className=' text-base md:text-2xl basis-[70%]  font-extrabold font-["Open_Sans"] mr-auto'>
+                <h3 className=' text-base md:text-2xl basis-[80%]  font-extrabold font-["Open_Sans"] mr-auto'>
                   Is my personal and payment information secure on this
                   platform? 
                 </h3>
