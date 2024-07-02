@@ -172,6 +172,7 @@ export default function Signin() {
                     </ul>) */}
                   </div>
                 )}
+                <a href='#' class="forgot-password   font-['Open_Sans'] text-base  mt-2 self-end ">Forgot password ?</a>
               </div>
 
               {isFormSubmittable() ? (
