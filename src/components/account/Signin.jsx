@@ -42,9 +42,9 @@ const validatePassword = (value) => {
   if (value.trim() === "") {
     return "Password is required";
   }
-  if (!value.match(passwordRegex)) {
-    return "invalid  Username or Password ";
-  }
+  // if (!value.match(passwordRegex)) {
+  //   return "invalid  Username or Password ";
+  // }
   return null;
 };
 
