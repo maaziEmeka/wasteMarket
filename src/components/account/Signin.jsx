@@ -4,11 +4,20 @@ import Signup from './Signup';
 
 
 const validateUsername = (value) => {
+  const emailRegex = /^[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}$/;
   const usernameRegex = /^[a-zA-Z0-9_]{5,}$/;
   if (value.trim() === "") {
     return "Username is required";
   }
-  if (!value.match(usernameRegex) || !value.match(emailRegex)) {
+  // if (!value.match(usernameRegex) || !value.match(emailRegex)) {
+  //   return "Enter a valid username or email.";
+  // }
+  if (value.match(emailRegex)) {
+    // If it's an email, we don't need to check the username regex
+    return null;
+  }
+
+  if (!value.match(usernameRegex)) {
     return "Enter a valid username or email.";
   }
   
