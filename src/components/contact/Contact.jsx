@@ -6,7 +6,7 @@ import { FiPhone } from "react-icons/fi";
 export default function Contact() {
   return (
     <>
-      <div className="  bg-[#266024] px-6 md:px-10 rounded-tl-3xl rounded-tr-3xl">
+      <div id="contact" className="  bg-[#266024] px-6 md:px-10 rounded-tl-3xl rounded-tr-3xl">
         <div className="  max-w-[1440px] m-auto  min-h-screen py-20 flex flex-col justify-between  ">
           <h1 className="why lg:text-5xl md:text-4xl  sm:text-3xl text-xl font-bold text-center text-white font-['Open_Sans'] ">
             Connect with us to initiate B2B or B2C setups.

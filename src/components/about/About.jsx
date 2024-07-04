@@ -4,7 +4,10 @@ import garden from "../../assets/images/illustration/garden.svg";
 function About() {
   return (
     <>
-      <div className="min-h-screen py-20 px-6 md:px-10  bg-[#f1fff1]">
+      <div
+        id="about"
+        className="min-h-screen py-20 px-6 md:px-10  bg-[#f1fff1]"
+      >
         <div className="mx-auto max-w-[1440px] grid gap-y-20 lg:gap-y-0  lg:grid-cols-[repeat(auto-fit,minmax(50%,auto))] place-items-center justify-between md:items-center  ">
           <img
             className="lg:justify-self-start"

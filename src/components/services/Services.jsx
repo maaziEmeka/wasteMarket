@@ -10,7 +10,7 @@ import hardware from "../../assets/images/services/hardware.png";
 const Services = () => {
   return (
     <>
-      <div className=" px-6 md:px-10 min-h-screen py-20">
+      <div id="services" className=" px-6 md:px-10 min-h-screen py-20">
         <div className="section max-w-[1440px]  mx-auto">
           <h2 className="title font-bold text-2xl md:text-4xl text-[#245E22] text-center">
             E-commerce platform for trading managed waste materials

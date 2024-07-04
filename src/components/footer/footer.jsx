@@ -8,7 +8,7 @@ import { FaLinkedin } from "react-icons/fa";
 export default function footer() {
   return (
     <>
-      <footer className="bg-[#f2f2f2] px-6 md:px-10 py-20  ">
+      <footer id="footer" className="bg-[#f2f2f2] px-6 md:px-10 py-20  ">
         <div className="flex flex-col lg:flex-row justify-between gap-5  max-w-[1440px] mx-auto">
           <a href="" className=" flex-1">
             <img src={logo} alt="WasteMarket" />

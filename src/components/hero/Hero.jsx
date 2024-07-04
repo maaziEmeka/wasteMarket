@@ -4,7 +4,7 @@ import bag from "../../assets/images/illustration/moneybag.svg"
 const Hero = () => {
   return (
     <>
-      <div className="  h-screen overflow-hidden bg-[#266024] px-6 md:px-10">
+      <div id="hero" className="  h-screen overflow-hidden bg-[#266024] px-6 md:px-10">
         <div className=" herogrid relative max-w-[1440px] mx-auto h-screen grid lg:grid-cols-[repeat(auto-fit,minmax(50%,auto))] place-items-center ">
           <div className="text relative z-1 col-[1/span 1]   grid grid-cols-[repeat(2,minmax(auto,1fr))] gap-y-4 place-items-center lg:justify-items-start  sm:self-center text-center lg:text-left">
             <div className="col-span-full font-['Open_Sans']   text-white leading-tight lg:leading-[60px] font-bold text-[8vw] lg:text-5xl xl:text-[58px] xl:leading-[60px]">

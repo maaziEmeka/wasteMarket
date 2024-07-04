@@ -13,7 +13,7 @@ export default function Faqs() {
   
   return (
     <>
-      <div className=" px-6 md:px-10 min-h-screen py-20">
+      <div id="faqs" className=" px-6 md:px-10 min-h-screen py-20">
         <div className="section max-w-[1440px]  mx-auto">
           <h2 className="title font-bold text-3xl md:text-5xl  text-[#255f23] text-center">
             Frequently Asked Questions.

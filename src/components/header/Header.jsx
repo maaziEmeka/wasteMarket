@@ -12,7 +12,7 @@ const Header = () => {
   const handleMenu = () => setshowMenu(!showMenu);
   return (
     <>
-      <header className="bg-[#f2f2f2] shadow z-10  fixed w-full   px-6 md:px-10 py-3  ">
+      <header id="header" className="bg-[#f2f2f2] shadow z-10  fixed w-full   px-6 md:px-10 py-3  ">
         <div className="flex flex-wrap items-center max-w-[1440px] mx-auto">
           <a href="" className="flex-grow flex-shrink-0">
             <img src={logo} alt="WasteMarket" />

@@ -7,7 +7,7 @@ import save from "../../assets/images/illustration/save.svg"
 export default function Guide() {
   return (
     <>
-      <div className="min-h-screen py-20 px-6 md:px-10  bg-[#f1fff1]">
+      <div id="guide" className="min-h-screen py-20 px-6 md:px-10  bg-[#f1fff1]">
         <div className="mx-auto max-w-[1440px] grid gap-6  xl:grid-cols-2 items-start">
           <img
             src={guide}
