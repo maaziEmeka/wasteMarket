@@ -27,5 +27,8 @@
     }
     
       }
+      .nav-links{
+        @apply underline underline-offset-4 decoration-4 decoration-[#00A36A]
+      }
 }
 

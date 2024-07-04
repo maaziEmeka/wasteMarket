@@ -1,3 +1,6 @@
+import { Link } from "react-router-dom";
+import {Link as Links} from "react-scroll"
+
 const Nav = () => {
   return (
     <>
@@ -5,35 +8,35 @@ const Nav = () => {
         <nav className="">
           <ul className=" p-0 list-none  ">
             <li className=" my-8 text-lg   ">
-              <a href="">About</a>
+              <Links to="about" smooth={true} spy={true} duration={500} activeClass="nav-links">About</Links>
             </li>
             <li className=" my-8 text-lg">
-              <a href="">Services</a>
+              <Links to="services" smooth={true} spy={true} duration={500} activeClass="nav-links">Services</Links>
             </li>
             <li className=" my-8 text-lg">
-              <a href="">FAQs</a>
+              <Links to="faqs" smooth={true} spy={true} duration={500} activeClass="nav-links">FAQs</Links>
             </li>
             <li className=" my-8 text-lg">
-              <a href="">Contact</a>
+              <Links to="contact" smooth={true} spy={true} duration={500} activeClass="nav-links">Contact</Links>
             </li>
             <li className=" my-8 text-lg">
-              <a href="">Guide</a>
+              <Links to="guide" smooth={true} spy={true} duration={500} activeClass="nav-links">Guide</Links>
             </li>
           </ul>
         </nav>
         <span className="flex gap-x-4 justify-between my-8 w-full">
-          <a
+          <Link to={"login"}
             className="text-center shadow-md flex-initial  font-medium inline-block p-[10px] rounded-full w-[120px] h-[39] bg-[#00A36A] text-white"
             href=""
           >
             Login
-          </a>
-          <a
+          </Link>
+          <Link to={"signup"}
             className="text-center shadow-md flex-initial border border-solid border-[#00A36A] font-medium inline-block p-[10px] rounded-full w-[120px] h-[39] bg-white text-[#00A36A]"
             href=""
           >
             Sign Up
-          </a>
+          </Link>
         </span>
       </div>
     </>
