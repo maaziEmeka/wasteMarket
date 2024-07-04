@@ -5,6 +5,8 @@ import furniture from "../../assets/images/services/furniture.png";
 import textile from "../../assets/images/services/textiles.png";
 import appliance from "../../assets/images/services/appliance.png";
 import hardware from "../../assets/images/services/hardware.png";
+import { Link as Links } from 'react-scroll';
+import { Link } from 'react-router-dom';
 
 
 const Services = () => {
@@ -28,16 +30,16 @@ const Services = () => {
               <p className="description text-lg text-[#565353] flex-1">
                 These include but not limited to aluminium, copper, lead,
                 nickel, tin, zinc, as well as all kinds of metals containers ..{" "}
-                <a href="" className="text-[#00A36A] font-medium ">
+                <Links to="guide" smooth={true} duration={500} className="cursor-pointer text-[#00A36A] font-medium ">
                   Learn More
-                </a>
+                </Links>
               </p>
-              <a
+              <Link to={"signup"}
                 href="http://"
                 className="p-3 text-center text-white text-lg font-semibold bg-[#00A36A] rounded-xl"
               >
                 Trade Now
-              </a>
+              </Link>
             </div>
             <div className="card flex flex-col py-8 px-5 gap-5 rounded-xl shadow-lg">
               <img src={plastics} alt="scrap metals" className=" rounded-xl" />
@@ -45,18 +47,18 @@ const Services = () => {
                 PLASTICS
               </h3>
               <p className="description text-lg text-[#565353] flex-1">
-                Any form of plastic that you may call rubbish might just be a
-                cashback waiting to be earned ..{" "}
-                <a href="" className="text-[#00A36A] font-medium ">
+                Any form  plastic that you may call rubbish might just be a
+                cashback waiting to be earned ..
+                <Links to="guide" smooth={true} duration={500} className="cursor-pointer text-[#00A36A] font-medium ">
                   Learn More
-                </a>
+                </Links>
               </p>
-              <a
+              <Link to={"signup"} 
                 href="http://"
                 className="p-3 text-center text-white text-lg font-semibold bg-[#00A36A] rounded-xl"
               >
                 Trade Now
-              </a>
+              </Link>
             </div>
             <div className="card flex flex-col py-8 px-5 gap-5 rounded-xl shadow-lg">
               <img src={furniture} alt="scrap metals" className=" rounded-xl" />
@@ -66,16 +68,16 @@ const Services = () => {
               <p className="description text-lg text-[#565353] flex-1">
                 Resell any piece of furniture thats redundant or obsolete make
                 the best out of your property..{" "}
-                <a href="" className="text-[#00A36A] font-medium ">
+                <Links to="guide" smooth={true} duration={500} className="cursor-pointer text-[#00A36A] font-medium ">
                   Learn More
-                </a>
+                </Links>
               </p>
-              <a
+              <Link to={"signup"} 
                 href="http://"
                 className="p-3 text-center text-white text-lg font-semibold bg-[#00A36A] rounded-xl"
               >
                 Trade Now
-              </a>
+              </Link>
             </div>
             <div className="card flex flex-col py-8 px-5 gap-5 rounded-xl shadow-lg">
               <img src={textile} alt="scrap metals" className=" rounded-xl" />
@@ -85,16 +87,16 @@ const Services = () => {
               <p className="description text-lg text-[#565353] flex-1">
                 You certainly have clothes that you have outgrown or has gone
                 out of fashion , cash-in on them and update your style..{" "}
-                <a href="" className="text-[#00A36A] font-medium ">
+                <Links to="guide" smooth={true} duration={500} className="cursor-pointer text-[#00A36A] font-medium ">
                   Learn More
-                </a>
+                </Links>
               </p>
-              <a
+              <Link to="signup" 
                 href="http://"
                 className="p-3 text-center text-white text-lg font-semibold bg-[#00A36A] rounded-xl"
               >
                 Trade Now
-              </a>
+              </Link>
             </div>
             <div className="card flex flex-col py-8 px-5 gap-5 rounded-xl shadow-lg">
               <img src={appliance} alt="scrap metals" className=" rounded-xl" />
@@ -104,16 +106,16 @@ const Services = () => {
               <p className="description text-lg text-[#565353] flex-1">
                 That hit to start appliance might just require a change, cash in
                 on it and get the latest tech out there..{" "}
-                <a href="" className="text-[#00A36A] font-medium ">
+                <Links to="guide" smooth={true} duration={500} className="cursor-pointer text-[#00A36A] font-medium ">
                   Learn More
-                </a>
+                </Links>
               </p>
-              <a
+              <Link to={"signup"} 
                 href="http://"
                 className="p-3 text-center text-white text-lg font-semibold bg-[#00A36A] rounded-xl"
               >
                 Trade Now
-              </a>
+              </Link>
             </div>
             <div className="card flex flex-col py-8 px-5 gap-5 rounded-xl shadow-lg">
               <img src={hardware} alt="scrap metals" className=" rounded-xl" />
@@ -123,16 +125,16 @@ const Services = () => {
               <p className="description text-lg text-[#565353] flex-1">
                 For the tech gurus out there that obsolete hardware lying beside you might just
                 be the code to run to get  a new tech  ..{" "}
-                <a href="" className="text-[#00A36A] font-medium ">
+                <Links to="guide" smooth={true} duration={500} className="cursor-pointer text-[#00A36A] font-medium ">
                   Learn More
-                </a>
+                </Links>
               </p>
-              <a
+              <Link to={"signup"} 
                 href="http://"
                 className="p-3 text-center text-white text-lg font-semibold bg-[#00A36A] rounded-xl"
               >
               Trade Now
-              </a>
+              </Link>
             </div>
           </div>
         </div>

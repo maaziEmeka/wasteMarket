@@ -1,6 +1,7 @@
 import React, { useState } from 'react'
 import logo from  "../../assets/images/logo/logo.svg"
 import Signup from './Signup';
+import { Link } from 'react-router-dom';
 
 
 const validateUsername = (value) => {
@@ -110,13 +111,13 @@ export default function Signin() {
           <div className="signupcard w-[85%] sm:w-full max-w-lg  p-[30px]    shadow-md rounded-3xl bg-white flex flex-col gap-8  ">
             <div className="signupcard__header ">
               {" "}
-              <a href="" className="">
+              <Link to={"/"} className="cursor-pointer">
                 <img
                   src={logo}
                   className=" w-[60%]  sm:w-auto"
                   alt="WasteMarket"
                 />
-              </a>
+              </Link>
             </div>
             <form className="grid grid-cols-1 gap-3 sm:gap-8">
               <div className="signupcard__body__title text-2xl sm:text-4xl font-semibold">

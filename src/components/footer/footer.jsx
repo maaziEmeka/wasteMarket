@@ -4,15 +4,16 @@ import { FaFacebook } from "react-icons/fa";
 import { BsTwitterX } from "react-icons/bs";
 import { RiInstagramFill } from "react-icons/ri";
 import { FaLinkedin } from "react-icons/fa";
+import { Link } from 'react-scroll';
 
 export default function footer() {
   return (
     <>
       <footer id="footer" className="bg-[#f2f2f2] px-6 md:px-10 py-20  ">
         <div className="flex flex-col lg:flex-row justify-between gap-5  max-w-[1440px] mx-auto">
-          <a href="" className=" flex-1">
+          <Link to={"hero"} smooth={true} duration={500} className="cursor-pointer flex-1">
             <img src={logo} alt="WasteMarket" />
-          </a>
+          </Link>
 
           <nav className="flex flex-col lg:flex-row gap-10  lg:gap-20">
             <ul className="p-0 list-none flex flex-col gap-5">
@@ -20,16 +21,16 @@ export default function footer() {
                 Quick Links
               </div>
               <li className="md:text-xl  text-[#245E22;]  text-lg   ">
-                <a href="">About</a>
+                <Link to={"about"} className='cursor-pointer' duration={500} smooth={true}>About</Link>
               </li>
               <li className="md:text-xl  text-[#245E22;]   text-lg">
-                <a href="">Guide</a>
+                <Link to={"guide"} className='cursor-pointer' duration={500} smooth={true}>Guide</Link>
               </li>
               <li className="md:text-xl  text-[#245E22;]   text-lg">
-                <a href="">FAQs</a>
+                <Link to={"faqs"} duration={500} className='cursor-pointer' smooth={true}>FAQs</Link>
               </li>
               <li className="md:text-xl  text-[#245E22;]   text-lg">
-                <a href="">Contact</a>
+                <Link to={"contact"} duration={500} className='cursor-pointer' smooth={true}>Contact</Link>
               </li>
             </ul>
             <ul className="p-0 list-none flex flex-col gap-5">
@@ -37,16 +38,16 @@ export default function footer() {
                 Our Services
               </div>
               <li className="md:text-xl  text-[#245E22;]  text-lg   ">
-                <a href="">WasteMarket</a>
+                <Link to={"hero"} className="cursor-pointer" duration={500} smooth={true}>WasteMarket</Link>
               </li>
               <li className="md:text-xl  text-[#245E22;]   text-lg">
-                <a href="">Recycling</a>
+                <Link to={"#"} className="cursor-pointer" duration={500} smooth={true}>Recycling</Link>
               </li>
               <li className="md:text-xl  text-[#245E22;]   text-lg">
-                <a href="">E-Cleanup</a>
+                <Link to={"#"} className="cursor-pointer" duration={500} smooth={true}>E-Cleanup</Link>
               </li>
               <li className="md:text-xl text-[#245E22;]    text-lg">
-                <a href="">Consultancy</a>
+                <Link to={"#"} className="cursor-pointer" duration={500} smooth={true}>Consultancy</Link>
               </li>
             </ul>
 
@@ -55,24 +56,24 @@ export default function footer() {
                 Socials
               </div>
               <li className="md:text-xl inline-block mr-5   text-[#245E22;]  text-lg">
-                <a href="">
+                <Link to={"#"} className="cursor-pointer" duration={500} smooth={true}>
                   <FaFacebook />
-                </a>
+                </Link>
               </li>
               <li className="md:text-xl inline-block mr-5 text-[#245E22;]   text-lg">
-                <a href="">
+                <Link to={"#"} className="cursor-pointer" duration={500} smooth={true}>
                   <BsTwitterX />
-                </a>
+                </Link>
               </li>
               <li className="md:text-xl inline-block mr-5 text-[#245E22;]   text-lg">
-                <a href="">
+                <Link to={"#"} className="cursor-pointer" duration={500} smooth={true}>
                   <RiInstagramFill />
-                </a>
+                </Link>
               </li>
               <li className="md:text-xl inline-block mr-5 text-[#245E22;]   text-lg">
-                <a href="">
+                <Link to={"#"} className="cursor-pointer" href="">
                   <FaLinkedin />
-                </a>
+                </Link>
               </li>
             </ul>
           </nav>

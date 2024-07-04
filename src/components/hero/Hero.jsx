@@ -1,5 +1,7 @@
+import { Link as Links} from "react-scroll";
 import hero from "../../assets/images/hero/hero3.png"
 import bag from "../../assets/images/illustration/moneybag.svg"
+import { Link } from "react-router-dom";
 
 const Hero = () => {
   return (
@@ -26,13 +28,13 @@ const Hero = () => {
               disposing.
             </p>
 
-            <span className="col-span-full md:col-span-1  border-2 border-[#00A36A] bg-[#00A36A] shadow-green-600 text-xl sm:text-2xl cursor-pointer lg:w-[90%]   text-white font-medium rounded-[10px] text-center p-3 px-10 lg:px-0   ">
+            <Link to={"signup"} className="col-span-full md:col-span-1  border-2 border-[#00A36A] bg-[#00A36A] shadow-green-600 text-xl sm:text-2xl cursor-pointer lg:w-[90%]   text-white font-medium rounded-[10px] text-center p-3 px-10 lg:px-0   ">
               Get Started
-            </span>
+            </Link>
 
-            <span className="hidden md:inline-block lg:justify-self-end  border-2 border-solid border-white shadow-green-600 text-xl  sm:text-2xl cursor-pointer  lg:w-[90%]    text-white font-medium rounded-[10px] text-center px-10 lg:px-0 p-3">
+            <Links to="guide" smooth={true} duration={500} className="hidden md:inline-block lg:justify-self-end  border-2 border-solid border-white shadow-green-600 text-xl  sm:text-2xl cursor-pointer  lg:w-[90%]    text-white font-medium rounded-[10px] text-center px-10 lg:px-0 p-3">
               Learn More
-            </span>
+            </Links>
           </div>
 
           <div className="image    sm:hidden  lg:block col-[1/-1] self-end lg:justify-self-end  xl:max-w-[60%] lg:max-w-[70%] max-w-[100%]  ">

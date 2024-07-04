@@ -1,5 +1,6 @@
 import recycle from "../../assets/images/illustration/recycle.svg";
 import garden from "../../assets/images/illustration/garden.svg";
+import { Link } from "react-scroll";
 
 function About() {
   return (
@@ -23,9 +24,9 @@ function About() {
               and water pollution , leveraging information technology and
               economical incentives.
             </p>
-            <span className=" border-2 border-solid border-[#255f23] shadow-green-600  sm:text-2xl cursor-pointer  text-[#255f23] font-medium rounded-[10px] text-center px-10 p-3">
+            <Link to="services" smooth={true} duration={500} className=" border-2 border-solid border-[#255f23] shadow-green-600  sm:text-2xl cursor-pointer  text-[#255f23] font-medium rounded-[10px] text-center px-10 p-3">
               Our Services
-            </span>
+            </Link>
           </div>
           <div className=" flex flex-col items-center md:items-end lg:items-start lg:text-left gap-5 text-center md:text-right">
             <h1 className="md:text-5xl text-2xl font-black font-['Open_Sans'] ">
@@ -36,9 +37,9 @@ function About() {
               safer and healthier environment for living , to make waste
               management and waste recycling a revenue market.
             </p>
-            <span className="  bg-[#00A36A]  shadow-green-600  sm:text-2xl cursor-pointer  text-white font-medium rounded-[10px] text-center px-10 p-3">
+            <Link to="contact" smooth={true} duration={500} className="  bg-[#00A36A]  shadow-green-600  sm:text-2xl cursor-pointer  text-white font-medium rounded-[10px] text-center px-10 p-3">
               Get in Touch
-            </span>
+            </Link>
           </div>
           <img
             className="lg:justify-self-center "
