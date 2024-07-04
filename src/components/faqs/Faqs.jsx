@@ -1,4 +1,5 @@
 import React, { useState } from 'react'
+import { Link } from 'react-scroll';
 
 export default function Faqs() {
     const [showAnswer1,setshowAnswer1]= useState(false)
@@ -25,21 +26,21 @@ export default function Faqs() {
                 <h3 className=' text-base md:text-2xl basis-[80%]  font-extrabold font-["Open_Sans"] mr-auto'>
                   What is Waste Market ?
                 </h3>
-                <a
+                <span
                   onClick={() => setshowAnswer1(!showAnswer1)}
-                  href="http://"
-                  className="sm:text-5xl text-3xl  font-semibold text-[#00A36A]"
+                  
+                  className="cursor-pointer sm:text-5xl text-3xl  font-semibold text-[#00A36A]"
                 >
                   {showAnswer1 ? <span>-</span> : <span>+</span>}
-                </a>
+                </span>
                 {showAnswer1 && (
                   <p className="description md:text-2xl text-lg  text-black flex-100% transition-all duration-200 font-['Open_Sans']">
                     WasteMarket is an online platform for trading your waste
                     materials you intend disposing , WasteMarket provides a
                     means of regaining value from obsolete private property.{" "}
-                    <a href="" className="text-[#00A36A] font-medium">
+                    <Link to={"guide"} smooth={true} duration={500} className="cursor-pointer text-[#00A36A] font-medium">
                       Learn More.
-                    </a>
+                    </Link>
                   </p>
                 )}
               </div>
@@ -48,22 +49,22 @@ export default function Faqs() {
                 <h3 className=' text-base md:text-2xl basis-[80%]  font-extrabold font-["Open_Sans"] mr-auto'>
                   What types of waste can I trade on this platform ?
                 </h3>
-                <a
+                <span
                   onClick={() => setshowAnswer2(!showAnswer2)}
-                  href="http://"
-                  className="sm:text-5xl text-3xl  font-semibold text-[#00A36A]"
+                  
+                  className="cursor-pointer sm:text-5xl text-3xl  font-semibold text-[#00A36A]"
                 >
                   {showAnswer2 ? <span>-</span> : <span>+</span>}
-                </a>
+                </span>
                 {showAnswer2 && (
                   <p className="description md:text-2xl text-lg  text-black flex-100% transition-all duration-200 font-['Open_Sans']">
                     Our platform allows you to trade various types of waste,
                     including recyclable materials, organic waste, and hazardous
                     waste. Please check our acceptable materials list for more
                     information..{" "}
-                    <a href="" className="text-[#00A36A] font-medium">
+                    <Link to={"guide"} smooth={true} duration={500} className="cursor-pointer text-[#00A36A] font-medium">
                       Learn More.
-                    </a>
+                    </Link>
                   </p>
                 )}
               </div>
@@ -72,22 +73,22 @@ export default function Faqs() {
                 <h3 className=' text-base md:text-2xl basis-[80%]  font-extrabold font-["Open_Sans"] mr-auto'>
                   How do I create an account on this platform ?
                 </h3>
-                <a
+                <span
                   onClick={() => setshowAnswer3(!showAnswer3)}
-                  href="http://"
-                  className="sm:text-5xl text-3xl  font-semibold text-[#00A36A]"
+                  
+                  className="cursor-pointer sm:text-5xl text-3xl  font-semibold text-[#00A36A]"
                 >
                   {showAnswer3 ? <span>-</span> : <span>+</span>}
-                </a>
+                </span>
                 {showAnswer3 && (
                   <p className="description md:text-2xl text-lg  text-black flex-100% transition-all duration-200 font-['Open_Sans']">
                     Creating an account is easy! Simply click on the "Get
                     Started" button at the left corner of our website, fill out
                     the registration form, and verify your email address. You
                     can then log in to your account and start trading waste.{" "}
-                    <a href="" className="text-[#00A36A] font-medium">
+                    <Link to={"guide"} smooth={true} duration={500} className="cursor-pointer text-[#00A36A] font-medium">
                       Learn More.
-                    </a>
+                    </Link>
                   </p>
                 )}
               </div>
@@ -97,13 +98,13 @@ export default function Faqs() {
                   What is the process for buying and selling waste on this
                   platform?
                 </h3>
-                <a
+                <span
                   onClick={() => setshowAnswer4(!showAnswer4)}
-                  href="http://"
-                  className="sm:text-5xl text-3xl  font-semibold text-[#00A36A]"
+                  
+                  className="cursor-pointer sm:text-5xl text-3xl  font-semibold text-[#00A36A]"
                 >
                   {showAnswer4 ? <span>-</span> : <span>+</span>}
-                </a>
+                </span>
                 {showAnswer4 && (
                   <p className="description md:text-2xl text-lg  text-black flex-100% transition-all duration-200 font-['Open_Sans']">
                     Our platform connects buyers and sellers of waste through a
@@ -112,9 +113,9 @@ export default function Faqs() {
                     Sellers can list their waste, receive orders, and arrange
                     for pickup or delivery. We provide a secure payment system
                     to ensure a smooth transaction.
-                    <a href="" className="text-[#00A36A] font-medium">
+                    <Link to={"guide"} smooth={true} duration={500} className="cursor-pointer text-[#00A36A] font-medium">
                       Learn More.
-                    </a>
+                    </Link>
                   </p>
                 )}
               </div>
@@ -126,22 +127,22 @@ export default function Faqs() {
                   How do I ensure the quality of the waste I'm buying or
                   selling?
                 </h3>
-                <a
+                <span
                   onClick={() => setshowAnswer5(!showAnswer5)}
-                  href="http://"
-                  className="sm:text-5xl text-3xl  font-semibold text-[#00A36A]"
+                  
+                  className="cursor-pointer sm:text-5xl text-3xl  font-semibold text-[#00A36A]"
                 >
                   {showAnswer5 ? <span>-</span> : <span>+</span>}
-                </a>
+                </span>
                 {showAnswer5 && (
                   <p className="description md:text-2xl text-lg  text-black flex-100% transition-all duration-200 font-['Open_Sans']">
                     We recommend that buyers and sellers communicate clearly
                     about the waste quality, quantity, and any specific
                     requirements. You can also check our quality guidelines for
                     more information.
-                    <a href="" className="text-[#00A36A] font-medium">
+                    <Link to={"guide"} smooth={true} duration={500} className="cursor-pointer text-[#00A36A] font-medium">
                       Learn More.
-                    </a>
+                    </Link>
                   </p>
                 )}
               </div>
@@ -151,22 +152,22 @@ export default function Faqs() {
                   What are the payment terms for buying and selling waste on
                   this platform ?
                 </h3>
-                <a
+                <span
                   onClick={() => setshowAnswer6(!showAnswer6)}
-                  href="http://"
-                  className="sm:text-5xl text-3xl  font-semibold text-[#00A36A]"
+                  
+                  className="cursor-pointer sm:text-5xl text-3xl  font-semibold text-[#00A36A]"
                 >
                   {showAnswer6 ? <span>-</span> : <span>+</span>}
-                </a>
+                </span>
                 {showAnswer6 && (
                   <p className="description md:text-2xl text-lg  text-black flex-100% transition-all duration-200 font-['Open_Sans']">
                     Our platform offers a secure payment system that protects
                     both buyers and sellers. Payment terms vary depending on the
                     type of waste and the agreement between the buyer and
                     seller. Please check our payment terms for more information.
-                    <a href="" className="text-[#00A36A] font-medium">
+                    <Link to={"guide"} smooth={true} duration={500} className="cursor-pointer text-[#00A36A] font-medium">
                       Learn More.
-                    </a>
+                    </Link>
                   </p>
                 )}
               </div>
@@ -176,21 +177,21 @@ export default function Faqs() {
                   How do I contact customer support if I have an issue with my
                   transaction ?
                 </h3>
-                <a
+                <span
                   onClick={() => setshowAnswer7(!showAnswer7)}
-                  href="http://"
-                  className="sm:text-5xl text-3xl  font-semibold text-[#00A36A]"
+                  
+                  className="cursor-pointer sm:text-5xl text-3xl  font-semibold text-[#00A36A]"
                 >
                   {showAnswer7 ? <span>-</span> : <span>+</span>}
-                </a>
+                </span>
                 {showAnswer7 && (
                   <p className="description md:text-2xl text-lg  text-black flex-100% transition-all duration-200 font-['Open_Sans']">
                     Our customer support team is available to help you with any
                     issues or concerns. You can contact us through our live
                     chat, email support@kode10x.com
-                    <a href="" className="text-[#00A36A] font-medium">
+                    <Link to={"guide"} smooth={true} duration={500} className="cursor-pointer text-[#00A36A] font-medium">
                       Learn More.
-                    </a>
+                    </Link>
                   </p>
                 )}
               </div>
@@ -200,22 +201,22 @@ export default function Faqs() {
                   Is my personal and payment information secure on this
                   platform? 
                 </h3>
-                <a
+                <span
                   onClick={() => setshowAnswer8(!showAnswer8)}
-                  href="http://"
-                  className="sm:text-5xl text-3xl  font-semibold text-[#00A36A]"
+                  
+                  className="cursor-pointer sm:text-5xl text-3xl  font-semibold text-[#00A36A]"
                 >
                   {showAnswer8 ? <span>-</span> : <span>+</span>}
-                </a>
+                </span>
                 {showAnswer8 && (
                   <p className="description md:text-2xl text-lg  text-black flex-100% transition-all duration-200 font-['Open_Sans']">
                     Yes, our platform takes the security of your personal and
                     payment information very seriously. We use industry-standard
                     encryption and secure servers to protect your data. Please
                     check our privacy policy for more information.
-                    <a href="" className="text-[#00A36A] font-medium">
+                    <Link to={"guide"} smooth={true} duration={500} className="cursor-pointer text-[#00A36A] font-medium">
                       Learn More.
-                    </a>
+                    </Link>
                   </p>
                 )}
               </div>
