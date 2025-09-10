@@ -15,7 +15,7 @@
     grid-area: hero;
 }
 
- @media screen and (min-width:360px) and (max-width:540px)  {
+ @media screen and (min-width:320px) and (max-width:540px)  {
    .image{
     display: none;
    }
@@ -26,6 +26,9 @@
          display: none;
     }
     
+      }
+      .nav-links{
+        @apply underline underline-offset-4 decoration-4 decoration-[#00A36A]
       }
 }
 
